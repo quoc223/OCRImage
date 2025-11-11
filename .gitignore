@@ -1,0 +1,4 @@
+# Bỏ qua file cấu hình cá nhân
+.env
+.vscode/
+__pycache__/
